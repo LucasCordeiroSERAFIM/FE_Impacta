@@ -16,14 +16,14 @@ Página responsiva de um restaurante italiano fictício, desenvolvida durante as
 ## Funcionalidades
 
 - Layout adaptado para desktop e celular, com ajustes para telas de até 768 px
-- Menu lateral no celular, aberto pelo ícone de hambúrguer e fechado pelo botão ou ao escolher um link
+- Menu lateral aberto pelo ícone de hambúrguer e fechado pelo botão ou ao escolher um link
 - Seção "Who are we?" com texto de apresentação e fotos do restaurante
 - Cardápio com categorias, pratos e preços
 - Seção de bebidas
 - Apresentação da equipe
 - Página de contato com formulário e validação nativa de campos obrigatórios
 
-> Projeto de estudo: as categorias do cardápio são apenas visuais, o formulário não envia dados a um servidor e a página interna `pages/menu.html` ainda tem conteúdo provisório.
+> Projeto de estudo: as categorias do cardápio são apenas visuais e o formulário não envia dados a um servidor.
 
 ## Imagens da aplicação
 

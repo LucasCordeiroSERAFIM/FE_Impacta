@@ -1,0 +1,20 @@
+/* Página de cardápio: complementa o style.css */
+.menu-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    color: var(--color-primary);
+}
+
+.menu-page {
+    padding: 2rem 1rem 4rem;
+}
+
+.menu-page h1 {
+    margin-bottom: 2rem;
+    text-align: center;
+    color: var(--color-primary);
+    font-family: "Playfair Display", serif;
+    font-size: 2.5rem;
+}
