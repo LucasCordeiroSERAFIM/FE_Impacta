@@ -22,9 +22,9 @@ Página responsiva de um restaurante italiano fictício, desenvolvida durante as
 - Página de cardápio com o mesmo carrossel
 - Seção de bebidas
 - Apresentação da equipe
-- Página de contato com formulário e validação nativa de campos obrigatórios
+- Página de contato com formulário, validação dos campos obrigatórios e aviso de demonstração ao enviar
 
-> Projeto de estudo: as categorias do cardápio são apenas visuais e o formulário não envia dados a um servidor.
+> Projeto de estudo: as categorias do cardápio são apenas visuais e o formulário de contato não envia a mensagem, só mostra um aviso.
 
 ## Imagens da aplicação
 
@@ -37,6 +37,10 @@ Página responsiva de um restaurante italiano fictício, desenvolvida durante as
 | Bebidas | Equipe |
 | --- | --- |
 | ![Seção de bebidas no desktop](docs/screenshots/desktop-drinks.jpg) | ![Seção da equipe no desktop](docs/screenshots/desktop-equipe.jpg) |
+
+| Contato |
+| --- |
+| ![Página de contato no desktop](docs/screenshots/desktop-contato.jpg) |
 
 ### Celular
 

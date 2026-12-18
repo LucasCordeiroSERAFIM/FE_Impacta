@@ -1,12 +1,4 @@
-/* Página de cardápio: complementa o style.css (o carrossel está lá) */
-.menu-nav {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 1rem 2rem;
-    color: var(--color-primary);
-}
-
+/* Página de cardápio: complementa o style.css (carrossel e barra de navegação estão lá) */
 .menu-page {
     padding: 2rem 1rem 4rem;
 }
@@ -17,10 +9,4 @@
     color: var(--color-primary);
     font-family: "Playfair Display", serif;
     font-size: 2.5rem;
-}
-
-@media (max-width: 768px) {
-    .menu-nav {
-        padding: 1rem;
-    }
 }

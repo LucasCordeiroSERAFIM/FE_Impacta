@@ -1,0 +1,136 @@
+/* Página de contato: complementa o style.css */
+.contact-page {
+    display: flex;
+    gap: 4rem;
+    max-width: 1100px;
+    margin: 2rem auto 4rem;
+    padding: 0 2rem;
+    align-items: stretch;
+}
+
+.contact-image {
+    flex: 1;
+    min-height: 500px;
+    background-image: url("../images/3.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.contact-content {
+    flex: 1;
+}
+
+.contact-content h1 {
+    color: var(--color-primary);
+    font-family: "Playfair Display", serif;
+    font-size: 2.5rem;
+    line-height: 1.2;
+}
+
+.contact-intro {
+    margin: 0.5rem 0 1.5rem;
+    color: var(--color-primary);
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.2rem;
+}
+
+.form-field label {
+    color: var(--color-primary);
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.optional {
+    font-weight: 400;
+    font-size: 0.85rem;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #999;
+    border-radius: 6px;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font: inherit;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(81, 86, 67, 0.25);
+}
+
+.form-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.75rem 2rem;
+    border: 1px solid var(--color-primary);
+    border-radius: 20px;
+    font: inherit;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-heading);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--color-primary);
+}
+
+.btn-secondary:hover {
+    background-color: rgb(138, 139, 134);
+}
+
+.form-status {
+    margin-top: 1rem;
+    color: var(--color-primary);
+    font-weight: 700;
+}
+
+/* Celular e tablet: uma coluna, foto em cima */
+@media (max-width: 768px) {
+    .contact-page {
+        flex-direction: column;
+        gap: 2rem;
+        margin-top: 1rem;
+        padding: 0 1rem;
+    }
+
+    .contact-image {
+        min-height: 220px;
+    }
+
+    .contact-content h1 {
+        font-size: 2rem;
+    }
+
+    .form-actions .btn {
+        flex: 1;
+    }
+}
