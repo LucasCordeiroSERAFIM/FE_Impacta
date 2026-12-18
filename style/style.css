@@ -48,6 +48,11 @@ ul {
     list-style-type: none;
 }
 
+/* ícone do menu lateral: só no celular */
+.menu-left li:first-child {
+    display: none;
+}
+
 .icon-hamburger {
     width: 30px;
     height: 30px;
@@ -77,6 +82,7 @@ ul {
 
 
 .menu-mobile {
+    display: none; /* só aparece no celular */
     visibility: hidden;
     position: fixed;
     left: -250px;
@@ -404,6 +410,10 @@ header h1 {
 
     .menu:last-of-type {
         display: none;
+    }
+
+    .menu-left li:first-child {
+        display: block;
     }
 
     .menu:first-of-type li:not(:first-child) {
