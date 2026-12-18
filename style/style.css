@@ -543,3 +543,107 @@ header h1 {
         }
     }
 }
+/* Carrossel de pratos */
+.carousel {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.carousel-track {
+    display: flex;
+    gap: 1.5rem;
+    flex: 1;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* esconde a barra no Firefox */
+}
+
+.carousel-track::-webkit-scrollbar {
+    display: none; /* esconde a barra no Chrome/Edge */
+}
+
+/* 4 pratos visíveis no desktop */
+.carousel-item {
+    flex: 0 0 calc((100% - 3 * 1.5rem) / 4);
+    scroll-snap-align: start;
+    text-align: center;
+}
+
+.carousel-item img {
+    width: 100%;
+    aspect-ratio: 4 / 7;
+    max-height: 380px; /* em telas menores a foto não passa da tela */
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.carousel-item h2 {
+    color: var(--color-primary);
+    font-family: "Playfair Display", serif;
+    font-size: 1.2rem;
+    margin-bottom: 0.25rem;
+}
+
+.carousel-item p {
+    color: var(--color-primary);
+}
+
+.carousel-btn {
+    flex: 0 0 auto;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--color-primary);
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--color-primary);
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.carousel-btn:hover:not(:disabled) {
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+}
+
+.carousel-btn:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.photo-credits {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--color-primary);
+}
+
+/* 2 pratos visíveis em tablets */
+@media (max-width: 768px) {
+    .carousel-item {
+        flex-basis: calc((100% - 1.5rem) / 2);
+    }
+}
+
+/* 1 prato visível no celular */
+@media (max-width: 480px) {
+    .carousel {
+        padding: 0 0.5rem;
+        gap: 0.5rem;
+    }
+
+    .carousel-item {
+        flex-basis: 100%;
+    }
+
+    .carousel-btn {
+        width: 36px;
+        height: 36px;
+        font-size: 1.5rem;
+    }
+}

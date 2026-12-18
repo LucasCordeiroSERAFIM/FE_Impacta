@@ -1,4 +1,4 @@
-/* Página de cardápio: complementa o style.css */
+/* Página de cardápio: complementa o style.css (o carrossel está lá) */
 .menu-nav {
     display: flex;
     justify-content: space-between;
@@ -17,4 +17,10 @@
     color: var(--color-primary);
     font-family: "Playfair Display", serif;
     font-size: 2.5rem;
+}
+
+@media (max-width: 768px) {
+    .menu-nav {
+        padding: 1rem;
+    }
 }

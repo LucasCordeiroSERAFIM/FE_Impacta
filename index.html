@@ -77,28 +77,63 @@
                 </div>
             </div> 
             <div class="menu-opions-slid">
-                <div class="row">
-                    <div class="col">
-                        <img src="images/Gnocchi.png" alt="food item 1">
+            <div class="carousel" data-carousel>
+                <button class="carousel-btn carousel-prev" type="button" aria-label="Pratos anteriores" data-carousel-prev>&#8249;</button>
+                <ul class="carousel-track" data-carousel-track>
+                    <li class="carousel-item">
+                        <img src="images/Bruschetta.jpg" alt="Tomato bruschetta">
+                        <h2>Tomato bruschetta</h2>
+                        <p>$8</p>
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/Minestrone.jpg" alt="Minestrone">
+                        <h2>Minestrone</h2>
+                        <p>$9</p>
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/Gnocchi.png" alt="Gnocchi with almonds">
                         <h2>Gnocchi with almonds</h2>
                         <p>$10</p>
-                    </div>
-                    <div class="col">
-                        <img src="images/Mini.png" alt="food item 2">
-                        <h2>Mini spinach  ravioli</h2>
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/Mini.png" alt="Mini spinach ravioli">
+                        <h2>Mini spinach ravioli</h2>
                         <p>$12</p>
-                    </div>
-                    <div class="col">
-                        <img src="images/Lasagna.png" alt="food item 3">
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/Pizza.jpg" alt="Pizza Margherita">
+                        <h2>Pizza Margherita</h2>
+                        <p>$14</p>
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/Carbonara.png" alt="Carbonara spaghetti">
+                        <h2>Carbonara spaghetti</h2>
+                        <p>$15</p>
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/Lasagna.png" alt="Lasagna">
                         <h2>Lasagna</h2>
                         <p>$18</p>
-                    </div>
-                    <div class="col">
-                            <img src="images/Carbonara.png" alt="food item 4">
-                            <h2>Carbonara spaghetti</h2>
-                            <p>$15</p>
-                    </div>
-                </div>
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/Risotto.jpg" alt="Shrimp risotto">
+                        <h2>Shrimp risotto</h2>
+                        <p>$20</p>
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/Tiramisu.jpg" alt="Tiramisu">
+                        <h2>Tiramisu</h2>
+                        <p>$7</p>
+                    </li>
+                    <li class="carousel-item">
+                        <img src="images/PannaCotta.jpg" alt="Panna cotta">
+                        <h2>Panna cotta</h2>
+                        <p>$7</p>
+                    </li>
+                </ul>
+                <button class="carousel-btn carousel-next" type="button" aria-label="Próximos pratos" data-carousel-next>&#8250;</button>
+            </div>
+            <p class="photo-credits">Algumas fotos são do Wikimedia Commons. <a href="https://github.com/LucasCordeiroSERAFIM/FE_Impacta#créditos-das-fotos" target="_blank">Ver créditos</a></p>
             </div>
          </section>
         <section class="drinks">
@@ -147,6 +182,7 @@
         </div>
         <script src="./js/script.js"></script>
         <script src="./js/active-menu.js"></script>
+        <script src="./js/carousel.js"></script>
     </body>
 </html>
 <!-- quando nao existe semantica (significado) utilizar div-->

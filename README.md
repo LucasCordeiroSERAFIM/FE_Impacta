@@ -18,7 +18,8 @@ Página responsiva de um restaurante italiano fictício, desenvolvida durante as
 - Layout adaptado para desktop e celular, com ajustes para telas de até 768 px
 - Menu lateral aberto pelo ícone de hambúrguer e fechado pelo botão ou ao escolher um link
 - Seção "Who are we?" com texto de apresentação e fotos do restaurante
-- Cardápio com categorias, pratos e preços
+- Cardápio com categorias e carrossel de 10 pratos, com botões para avançar e voltar (mostra 4, 2 ou 1 prato conforme a largura da tela e também aceita arrastar com o dedo)
+- Página de cardápio com o mesmo carrossel
 - Seção de bebidas
 - Apresentação da equipe
 - Página de contato com formulário e validação nativa de campos obrigatórios
@@ -75,6 +76,18 @@ FE_Impacta/
 ├── fonts/              # Fontes locais
 └── docs/screenshots/   # Imagens deste README
 ```
+
+## Créditos das fotos
+
+As fotos de bruschetta, minestrone, risoto, tiramisù e panna cotta vêm do [Wikimedia Commons](https://commons.wikimedia.org/) e foram recortadas para o formato dos cards:
+
+| Prato | Autor | Licença |
+| --- | --- | --- |
+| [Bruschetta](https://commons.wikimedia.org/wiki/File:Bruschetta.jpg) | Popo le Chien | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Minestrone](https://commons.wikimedia.org/wiki/File:Minestrone_soup_(2).jpg) | Robert Judge | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [Risoto de camarão](https://commons.wikimedia.org/wiki/File:Risotto_de_gambas,_restaurant_Danieli_(Vienne,_Autriche).jpg) | Benoît Prieur | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Tiramisù](https://commons.wikimedia.org/wiki/File:Tiramisu_at_Italian_restaurant_in_Japan.jpg) | Syced | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Panna cotta](https://commons.wikimedia.org/wiki/File:ELDERFLOWER_PANNA_COTTA_-_The_Meeting_Place_2025-06-28.jpg) | Andy Li | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
 ## Licença
 
